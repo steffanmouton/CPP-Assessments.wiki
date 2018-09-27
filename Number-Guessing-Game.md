@@ -1,9 +1,10 @@
 # Number Guessing Game Documentation
 
-Steffan Mouton -
-s188045,
-IntroCPP Assessment,
-Number Guessing Game
+Steffan Mouton
+
+s188045
+
+IntroCPP Assessment
 
 ## Requirements Documentation
 
